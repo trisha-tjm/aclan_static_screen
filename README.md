@@ -1,1 +1,0 @@
-# aclan_static_screen
